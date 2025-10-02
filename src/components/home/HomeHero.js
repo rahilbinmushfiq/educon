@@ -31,13 +31,13 @@ export default function HomeHero({ gsap, useGSAP }) {
   return (
     <section
       id="home-hero"
-      className="invisible min-h-dvh items-center justify-between px-5 pt-22 sm:px-8 lg:flex lg:px-12 xl:mx-auto xl:max-w-[1200px] xl:px-0"
+      className="invisible flex min-h-dvh items-center justify-around px-5 pt-22 max-xl:h-svh max-xl:flex-col sm:px-8 lg:px-12 xl:mx-auto xl:max-w-[1200px] xl:justify-between xl:px-0"
     >
-      <div className="basis-[45%]">
+      <div className="max-[375px]:pt-8 min-[375px]:pt-16 sm:pt-24 sm:max-xl:w-2/3 sm:max-xl:text-center md:pt-32 lg:pt-40 xl:basis-[45%] xl:pt-0">
         <h2 className="text-xs font-semibold text-[#279262] uppercase">
           No. 1 education consultancy firm
         </h2>
-        <h1 className="mt-3.5 mb-8 text-5xl font-semibold text-neutral-700">
+        <h1 className="mt-3.5 mb-7 text-2xl font-semibold text-neutral-700 sm:mb-8 sm:text-4xl lg:text-5xl">
           Let Your <span className="text-[#279262]">Successful</span> Journey
           Start with Us!
         </h1>
@@ -45,7 +45,7 @@ export default function HomeHero({ gsap, useGSAP }) {
           EduCon Education can fulfill your dream of studying abroad by finding
           the world&apos;s top universities and colleges that suit your needs.
         </p>
-        <div className="mt-12 flex gap-2.5">
+        <div className="mt-9 flex gap-2.5 sm:mt-12 sm:max-xl:mb-14 sm:max-xl:justify-center">
           <Link
             href="#"
             className="flex items-center gap-1.5 rounded-md bg-[#9CEFCA] px-4 py-2.5 text-xs font-semibold text-neutral-700"
@@ -63,7 +63,7 @@ export default function HomeHero({ gsap, useGSAP }) {
       </div>
       <DotLottieReact
         id="hero-lottie"
-        className="-mr-13 size-[75dvh] object-cover"
+        className="object-fit h-[50svh] w-full grow xl:-mr-13 xl:size-[75dvh] xl:object-cover"
         src="/lottie/hero-study.lottie"
         loop
         autoplay

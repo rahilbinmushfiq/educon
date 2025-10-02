@@ -52,9 +52,9 @@ export default function ConsultationModal() {
   return (
     <Dialog>
       <DialogTrigger asChild>
-        <Button className="flex w-fit cursor-pointer items-center gap-1.5 rounded-md bg-[#9CEFCA] px-4 py-2.5 text-xs font-semibold text-neutral-700 hover:bg-[#90debb]">
-          Book Consultation
-          <CgArrowRight size={18} />
+        <Button className="flex w-fit cursor-pointer items-center gap-1.5 rounded-md bg-[#9CEFCA] px-6 py-2.5 text-xs font-semibold text-neutral-700 hover:bg-[#90debb] sm:px-4">
+          Book <span className="max-sm:hidden">Consultation</span>
+          <CgArrowRight size={18} className="max-sm:hidden" />
         </Button>
       </DialogTrigger>
       <DialogContent className="sm:max-w-md">

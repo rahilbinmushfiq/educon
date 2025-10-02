@@ -43,18 +43,27 @@ export default function Header() {
   useGSAP(() => {
     const headerElement = document.querySelector("header"),
       navLinkElements = headerElement.querySelectorAll(
-        ":is(div > a, div > ul li)",
+        ":is(div > a, div > ul li, div > button)",
       );
 
     const tl = gsap.timeline({
-      defaults: { autoAlpha: 0, duration: 0.35, ease: "power1.out" },
+      defaults: { duration: 0.35, ease: "power1.out" },
     });
 
     // The on-scroll reveal animation in timeline
-    tl.set(headerElement, { autoAlpha: 1 }).from(navLinkElements, {
-      x: 50,
-      stagger: { amount: 0.2 },
-    });
+    tl.set(headerElement, { autoAlpha: 1 }).fromTo(
+      navLinkElements,
+      {
+        autoAlpha: 0,
+        x: 50,
+        stagger: { amount: 0.2 },
+      },
+      {
+        autoAlpha: 1,
+        x: 0,
+        stagger: { amount: 0.2 },
+      },
+    );
   });
 
   useGSAP(
@@ -78,9 +87,10 @@ export default function Header() {
           href="/"
           className={`${leckerliOne.className} inline text-2xl text-neutral-700`}
         >
-          EduCon
+          E<span className="max-sm:hidden">du</span>C
+          <span className="max-sm:hidden">on</span>
         </Link>
-        <ul className="flex gap-8 font-medium text-neutral-500">
+        <ul className="flex gap-8 font-medium text-neutral-500 max-sm:text-xs">
           <li>
             <Link href="/#home-hero">Home</Link>
           </li>
