@@ -1,36 +1,117 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# EduCon — Education Consultancy Website
 
-## Getting Started
+EduCon is a modern, responsive **education consultancy website** built with **Next.js 15 (App Router)**, **Tailwind CSS v4**, and **Radix UI**. Currently, the site is a **static website** showcasing consultancy services, study destinations, and features. In the future, EduCon will be integrated with a backend and database to support dynamic consultation bookings and content management.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## 🛠️ Tech Stack
+
+**Framework & Core**
+
+- [Next.js 15](https://nextjs.org/) (App Router)
+- [React 18](https://react.dev/)
+
+**Styling & UI**
+
+- [Tailwind CSS v4](https://tailwindcss.com/)
+- [Radix UI](https://www.radix-ui.com/) (Dialog, Select, Popover, Label)
+- [Lucide React](https://lucide.dev/) & [React Icons](https://react-icons.github.io/react-icons/)
+
+**Forms & State**
+
+- [React Hook Form](https://react-hook-form.com/)
+- [date-fns](https://date-fns.org/) — date utilities
+
+**Animations & Effects**
+
+- [GSAP](https://greensock.com/gsap/) + [@gsap/react](https://www.npmjs.com/package/@gsap/react)
+- [Lottie](https://lottiefiles.com/) via `@lottiefiles/dotlottie-react`
+- [tw-animate-css](https://www.npmjs.com/package/tw-animate-css)
+
+**Utilities**
+
+- `class-variance-authority`, `clsx`, `tailwind-merge` — class management utilities
+
+**Developer Experience**
+
+- ESLint + Prettier (with Tailwind plugin)
+- PostCSS with TailwindCSS plugin
+
+---
+
+## 📂 Project Structure
+
+```
+educon/
+├── public/              # Static assets (flags, icons, images, animations)
+├── src/
+│   ├── app/             # Next.js pages, layout, and global styles
+│   ├── components/      # UI and feature components
+│   ├── data/            # Static content (destinations, features)
+│   └── lib/             # Utility functions
+├── package.json         # Dependencies & scripts
+├── eslint.config.mjs    # Linting rules
+├── prettier.config.js   # Code formatting
+├── tailwind.config.js   # Tailwind configuration
+└── README.md            # Project documentation
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## ⚙️ Getting Started
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Prerequisites
 
-## Learn More
+- Node.js v18+
+- npm or yarn
 
-To learn more about Next.js, take a look at the following resources:
+### Installation
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+git clone git@github.com:rahilbinmushfiq/educon.git
+cd educon
+npm install
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Development
 
-## Deploy on Vercel
+```bash
+npm run dev       # Start development server
+npm run build     # Build for production
+npm start         # Run production build
+npm run lint      # Run ESLint checks
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## ✨ Features
+
+- Homepage with Lottie-powered hero section
+- Feature highlights (consultancy services)
+- Study abroad destinations showcase
+- Consultation modal for booking requests
+- Responsive mobile-first design
+- Accessible UI built with Radix primitives
+
+---
+
+## 📌 Roadmap / Future Plans
+
+- Backend integration for consultation bookings
+- Authentication for applicants and admins
+
+---
+
+## 🤝 Contributing
+
+This repository is **private and proprietary**. Contributions are managed internally by the YouthLink Tech. team. External contributions are not accepted.
+
+---
+
+## 📜 License
+
+This project is **proprietary software**. All rights reserved by **EduCon**. Unauthorized use, distribution, or modification of this code is strictly prohibited.
+
+---
+
+**Developed with ❤️ by YouthLink Tech. team for EduCon.**
